@@ -2,7 +2,7 @@
 
 📍 São Roque, SP &nbsp;·&nbsp; 🎓 Estudante de Análise e Desenvolvimento de Sistemas
 
-Em busca de estágio na área de TI. Venho me dedicando a SQL, Power BI e Python através de projetos práticos, mas estou aberta a diferentes frentes da tecnologia. Gosto de entender o porquê por trás de cada solução, não só reproduzir comandos.
+Em busca de estágio na área de TI. Venho me dedicando a SQL, Power BI e Python através de projetos práticos, com foco em dados, mas aberta a outras frentes de TI. Gosto de entender o porquê por trás de cada solução, não só reproduzir comandos.
 
 ## 🔧 Tecnologias
 
@@ -30,4 +30,4 @@ Investigação sobre o que a estrutura de uma URL revela sobre phishing, usando 
 [LinkedIn](https://www.linkedin.com/in/thais-albuquerque1999)
 
 ---
-*Perfil em construção, sempre adicionando novos projetos conforme aprendo.*
+
