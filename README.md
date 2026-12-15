@@ -1,33 +1,9 @@
-# Olá, sou a Thaís 👋
+Olá, sou a Thaís 👋
+📍 São Roque, SP · 🎓 Análise e Desenvolvimento de Sistemas (ADS)
 
-📍 São Roque, SP &nbsp;·&nbsp; 🎓 Estudante de Análise e Desenvolvimento de Sistemas
+Estudante de ADS em busca do primeiro estágio em tecnologia. Aprendo na prática: já desenvolvi projetos com SQL, Power BI e Python, tenho noções de HTML, CSS e JavaScript e estou me aprofundando em inteligência artificial. Uso ferramentas de IA como Claude Code e ChatGPT no dia a dia para desenvolver e acelerar meus projetos. Aberta a oportunidades em dados, IA, automação, desenvolvimento e suporte.
 
-Em busca de estágio na área de TI. Venho me dedicando a SQL, Power BI e Python através de projetos práticos, com foco em dados, mas aberta a outras frentes de TI. Gosto de entender o porquê por trás de cada solução, não só reproduzir comandos.
+🔧 Tecnologias
+SQL · Power BI · Python (pandas, numpy, matplotlib, seaborn) · Git/GitHub · HTML, CSS e JavaScript (noções) · IA e ferramentas de IA (Claude Code, ChatGPT)
 
-## 🔧 Tecnologias
-
-- SQL
-- Power BI
-- Python (pandas, numpy, matplotlib, seaborn)
-- HTML, CSS e JavaScript (base do início da jornada)
-
-## 📌 Projetos em destaque
-
-**[análise-de-vendas-sql-powerbi](https://github.com/thaispires-a/analise-de-vendas-sql-powerbi)**
-Análise de vendas utilizando SQL para consultas e Power BI para visualização de dados.
-
-**[lms.sqlite](https://github.com/thaispires-a/lms.sqlite)**
-Banco de dados SQLite de um LMS (plataforma de cursos), com autenticação, progresso de aulas e certificados. Projeto final do curso de SQLite da Origamid.
-
-**[social-media-impact-analysis](https://github.com/thaispires-a/social-media-impact-analysis)**
-Exploração do que os dados revelam sobre redes sociais e o bem-estar de estudantes, usando Python, pandas e seaborn.
-
-**[web-page-phishing](https://github.com/thaispires-a/web-page-phishing)**
-Investigação sobre o que a estrutura de uma URL revela sobre phishing, usando Python e SQL.
-
-## 📫 Contato
-
-[LinkedIn](https://www.linkedin.com/in/thais-albuquerque1999)
-
----
-
+📫 [thaispalb@gmail.com](mailto:thaispalb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/thais-albuquerque1999)
